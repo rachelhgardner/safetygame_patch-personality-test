@@ -1,26 +1,28 @@
-# SafetyGame_Patch Personality Test
+# Patch Day Personality Test
 
-build a whimsical game: **Patch Day Personality Test**
-**Core mechanic:** Users answer 3 playful questions about how they treat their laptop, then get assigned a “update personality” like “The Procrastinator,” “The Overnight Charger,” or “The Surprise Rebooter.”  
-**Why it would be fun or satisfying:** It’s light, shareable, and turns a dry update story into a fun identity reveal.
+**▶ Play the game: https://laptop-update-personality-quiz.lovable.app**
 
-This project was built with [Lovable](https://lovable.dev).
+Software updates are one of the simplest and most effective ways to stay secure,
+yet many people postpone them indefinitely. Patch Day Personality Test turns
+update habits into a lighthearted personality quiz.
 
-## Build with Lovable
+<img width="407" height="444" alt="image" src="https://github.com/user-attachments/assets/13165045-03cc-45d7-8c1f-0148428f528c" />
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/152596d5-5d32-470f-9742-22dde3b4fc34).
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## How it works
+Players answer three short questions about how they treat their laptop and are
+assigned an "update personality," such as The Procrastinator, The Overnight
+Charger, or The Surprise Rebooter.
 
-## Development
+## Why I built it
+News about software patches rarely holds people's attention. By framing update
+habits as a personality reveal, the game invites players to reflect on their own
+behavior and gives them a result they are likely to share, carrying a dry security
+topic further than a standard reminder would.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Part of a larger series
+While at the National Cybersecurity Center, I created the Daily Challenges series:
+more than 80 games released each weekday over four months, each focused on a single,
+practical security skill.
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+**Built with:** React, TypeScript, Tailwind CSS · prototyped with Lovable
